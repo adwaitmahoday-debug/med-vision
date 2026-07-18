@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Color System */
+  --color-brand-bg: #f8f9ff;
+  --color-brand-surface: #ffffff;
+  --color-brand-surface-dim: #cbdbf5;
+  --color-brand-surface-bright: #f8f9ff;
+  --color-brand-surface-lowest: #ffffff;
+  --color-brand-surface-low: #eff4ff;
+  --color-brand-surface-container: #e5eeff;
+  --color-brand-surface-high: #dce9ff;
+  --color-brand-surface-highest: #d3e4fe;
+  
+  --color-brand-text-main: #0b1c30;
+  --color-brand-text-muted: #434655;
+  --color-brand-border: #e2e8f0;
+  
+  --color-brand-primary: #004ac6;
+  --color-brand-primary-container: #2563eb;
+  --color-brand-primary-light: #eeefff;
+  
+  --color-brand-success: #006e2f;
+  --color-brand-success-bg: #dcfce7;
+  --color-brand-success-text: #166534;
+  
+  --color-brand-warning: #f59e0b;
+  --color-brand-warning-bg: #fef3c7;
+  --color-brand-warning-text: #92400e;
+  
+  --color-brand-error: #ba1a1a;
+  --color-brand-error-bg: #ffdad6;
+  --color-brand-error-text: #93000a;
+  
+  /* Radii */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-default: 1rem; /* 16px */
+  --radius-md: 1.5rem; /* 24px */
+  --radius-lg: 2rem; /* 32px */
+  --radius-xl: 3rem; /* 48px */
+  
+  /* Typography */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-technical: 'Geist', monospace;
+}
+
+:root {
+  --background: #f8f9ff;
+  --foreground: #0b1c30;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Custom Soft Multi-layered Shadow from design.md */
+.shadow-premium {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02), 0 10px 20px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-premium-hover:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04), 0 16px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Glassmorphism from design.md: 12px backdrop blur with 70% opacity white fill */
+.glass-header {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Base custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

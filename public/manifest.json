@@ -1,0 +1,22 @@
+{
+  "name": "MedLens - AI Medicine Verification",
+  "short_name": "MedLens",
+  "description": "AI-powered medicine verification and health assistant for rural and urban citizens.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9ff",
+  "theme_color": "#004ac6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
